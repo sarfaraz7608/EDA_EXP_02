@@ -1,5 +1,6 @@
 # Experiment 2: Exploratory Data Analysis (EDA) on Netflix Titles Dataset
-
+### NAME : SARFARAZ I
+### REGISTER NUMBER : 212225230252
 ## Aim
 
 To perform Exploratory Data Analysis (EDA) on the Netflix titles dataset using Pandas and NumPy. The experiment explores dataset information, handles missing values, performs data selection and filtering, applies string operations, analyzes content categories, creates pivot tables, performs hierarchical indexing, combines DataFrames, and analyzes Netflix content additions over time.
